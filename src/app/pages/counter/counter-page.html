@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Counter</title>
+  </head>
+  <body>
+    <hr />
+    <div class="container-btn">
+      <button (click)="increaseBy(1)">Aumentar contador</button>
+      <button (click)="decreaseBy(1)">Disminuir contador</button>
+      <button (click)="resetCounter(0)">Reiniciar contador</button>
+
+      <h2>Counter: {{ counter }}</h2>
+      <h2>Counter signal: {{ counterSignal() }}</h2>
+    </div>
+  </body>
+</html>
