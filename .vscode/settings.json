@@ -3,5 +3,11 @@
         "activityBar.background": "#273111",
         "titleBar.activeBackground": "#374518",
         "titleBar.activeForeground": "#F8FBF2"
+    },
+    "angular-schematics.schematicsDefaultOptions": {
+        "angular-*": {
+            "externalTemplate": true,
+            "skipStyle": true
+        }
     }
 }

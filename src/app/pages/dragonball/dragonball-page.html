@@ -1,18 +1,14 @@
 <section class="row">
-  <div class="col-12 col-sm-6">
+  <div class="container-form">
     <h2>Dragon Ball</h2>
-    <input type="text" class="form-control" placeholder="Buscar..." />
-    <input type="number" class="form-control mt-2" placeholder="Poder" />
+    <h2>Agregar: {{ name() }}</h2>
+    <input type="text" [value]="name()" (change)="name.set(txtName.value)" #txtName placeholder="Nombre" />
+    <input type="number" [value]="power()" (change)="power.set(+txtPower.value)" #txtPower placeholder="Poder" />
 
-    <button>Agregar</button>
+    <button (click)="addCharacter()">Guardar</button>
   </div>
 
   <div class="col-12 col-sm-6">
-    <h3>Listado</h3>
-    <ul>
-      @for (character of characters(); track character; let idx = $index) {
-      <li>{{ idx }} {{ character.name }} - {{ character.power }}</li>
-      }
-    </ul>
+
   </div>
 </section>

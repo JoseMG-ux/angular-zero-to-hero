@@ -1,0 +1,12 @@
+
+.text-danger {
+  color: red;
+}
+
+.container-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: center;
+  gap: 20px;
+}
