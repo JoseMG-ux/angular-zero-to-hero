@@ -1,0 +1,10 @@
+<section class="row">
+  <div class="container-form">
+    <h2>Dragon Ball</h2>
+    <dragonball-character-add (newCharacter)="dragonBallservices.addCharacter($event)" />
+  </div>
+
+  <div class="col-12 col-sm-6">
+    <dragonball-character-list [characters]="dragonBallservices.characters()" listName="Listado de personajes"></dragonball-character-list>
+  </div>
+</section>

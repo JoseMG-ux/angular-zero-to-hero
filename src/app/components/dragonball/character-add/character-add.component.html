@@ -1,0 +1,17 @@
+<h2>Agregar: {{ name() }}</h2>
+<input
+  type="text"
+  [value]="name()"
+  (change)="name.set(txtName.value)"
+  #txtName
+  placeholder="Nombre"
+/>
+<input
+  type="number"
+  [value]="power()"
+  (change)="power.set(+txtPower.value)"
+  #txtPower
+  placeholder="Poder"
+/>
+
+<button (click)="addCharacter()">Guardar</button>
